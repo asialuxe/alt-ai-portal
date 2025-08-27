@@ -1,0 +1,25 @@
+# Analytics AI Security Policy
+
+Contact: security@analytics-ai.app
+Contact: https://analytics-ai.app/security
+Expires: 2025-12-31T23:59:59.000Z
+Acknowledgments: https://analytics-ai.app/security/acknowledgments
+Policy: https://analytics-ai.app/security/policy
+Hiring: https://analytics-ai.app/careers
+
+# Preferred Languages
+Preferred-Languages: ru, en
+
+# Security Guidelines
+# Please report security vulnerabilities to security@analytics-ai.app
+# We aim to respond within 24 hours
+# Please allow up to 90 days for resolution before public disclosure
+
+# Bug Bounty Information
+# We currently do not offer monetary rewards
+# We provide recognition for responsible disclosure
+
+# Scope: Analytics AI web application and related services
+# Out of scope: Third-party services, social engineering
+
+# Thank you for helping keep Analytics AI secure!
